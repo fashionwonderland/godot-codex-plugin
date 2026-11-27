@@ -1,0 +1,17 @@
+{
+  "name": "wonderland-godot",
+  "plugins": [
+    {
+      "name": "godot",
+      "source": {
+        "source": "local",
+        "path": "./godot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

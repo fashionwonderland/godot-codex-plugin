@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "godot",
+  "version": "1.0.1",
+  "description": "Local Godot engine, project and editor tools with version-matched reference.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Godot",
+        "shortDescription": "Build and inspect Godot projects",
+        "longDescription": "Work with scenes, nodes, GDScript, shaders, animations, assets, 2D and 3D rendering, resources, editor sessions, debugging and export. Includes the installed engine API and official Asset Library discovery.",
+        "developerName": "WONDERLAND STUDIO",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Write"],
+        "defaultPrompt": ["Connect a Godot project and inspect its scenes.", "Build and preview a 3D scene with animation.", "Check project errors and compatible Asset Library extensions."],
+        "brandColor": "#478CBF",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

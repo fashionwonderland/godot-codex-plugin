@@ -1,0 +1,8 @@
+Godot Engine logo
+Copyright (c) 2017 Andrea Calabró
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/godotengine/godot/blob/master/misc/logo/LICENSE.txt
+https://godotengine.org/press/
+The unchanged Godot application icon identifies this integration's supported engine.
+Integration maintained by WONDERLAND STUDIO.
