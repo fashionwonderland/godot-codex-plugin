@@ -17,4 +17,4 @@ Open a new local chat and select the plugin. Ask it to inspect a selected projec
 
 ## Verification and updates
 
-Run `python3 -BI godot/check.py` from the repository root. Add `--graphics` to exercise the editor, animation, physics, glTF import and GPU rendering. The server checks stable GitHub Releases weekly while running. To install a newer release, refresh the Git marketplace with `codex plugin marketplace upgrade wonderland-godot` and run the plugin add command again.
+Run `python3 -BI godot/check.py` from the repository root. Add `--graphics` to exercise the editor, animation, physics, glTF import and GPU rendering. The server checks stable GitHub Releases (or stable version tags when there is no release) weekly while running. To install a newer release, refresh the Git marketplace with `codex plugin marketplace upgrade wonderland-godot` and run the plugin add command again.
